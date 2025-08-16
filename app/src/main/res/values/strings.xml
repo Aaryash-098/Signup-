@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FireBase</string>
+
+    <string name="title">SignUp Page</string>
+
+    <string name="name">Enter Your Name</string>
+
+    <string name="email">Enter Your Email Id</string>
+
+    <string name="password">Enter Password</string>
+
+    <string name="button">Register</string>
+
+    <string name="textView2">SignIn Page</string>
+</resources>
